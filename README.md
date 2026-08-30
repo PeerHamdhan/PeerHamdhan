@@ -154,7 +154,7 @@ object PeerHamdhan {
 
 | Project | Stack | Highlights |
 |---|---|---|
-| 🎮 [**Math Game**](https://play.google.com/store) | `Kotlin` `Android SDK` `Material Design` | ✅ Published on Google Play Store · 20+ dynamic arithmetic challenges · Real-time score tracking · Optimized for multiple device sizes |
+| 🎮 [**Math Game**](https://play.google.com/store/apps/details?id=com.release.mathgame&pli=1) | `Kotlin` `Android SDK` `Material Design` | ✅ Published on Google Play Store · 20+ dynamic arithmetic challenges · Real-time score tracking · Optimized for multiple device sizes |
 | 🎵 **Music Streaming App** *(In Progress)* | `React Native` `Node.js` `Spotify Web API` | 🔄 Cross-platform app with live music data · REST API integration · Component-based architecture · Responsive UI |
 
 </div>
