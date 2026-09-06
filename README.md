@@ -10,7 +10,7 @@
 
 ## 🧑‍💻 About Me
 
-<img align="right" width="380" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"/>
+<img align="right" width="380" src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif"/>
 
 ```kotlin
 object PeerHamdhan {
@@ -81,11 +81,11 @@ object PeerHamdhan {
 
 <div align="center">
 
-<a href="https://github.com/peerhamdhan">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=peerhamdhan&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10" />
+<a href="https://github.com/PeerHamdhan">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=PeerHamdhan&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10" />
 </a>
-<a href="https://github.com/peerhamdhan">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=peerhamdhan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10" />
+<a href="https://github.com/PeerHamdhan">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PeerHamdhan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10" />
 </a>
 
 </div>
@@ -96,7 +96,7 @@ object PeerHamdhan {
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=peerhamdhan&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=PeerHamdhan&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10)](https://git.io/streak-stats)
 
 </div>
 
@@ -106,7 +106,7 @@ object PeerHamdhan {
 
 <div align="center">
 
-[![Peer's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=peerhamdhan&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true)](https://github.com/peerhamdhan)
+[![Peer's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=PeerHamdhan&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true)](https://github.com/PeerHamdhan)
 
 </div>
 
@@ -116,7 +116,7 @@ object PeerHamdhan {
 
 <div align="center">
 
-[![Trophy](https://github-profile-trophy.vercel.app/?username=peerhamdhan&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)](https://github.com/peerhamdhan)
+[![Trophy](https://github-profile-trophy.vercel.app/?username=PeerHamdhan&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4)](https://github.com/PeerHamdhan)
 
 </div>
 
@@ -154,8 +154,7 @@ object PeerHamdhan {
 
 | Project | Stack | Highlights |
 |---|---|---|
-| 🎮 [**Math Game**](https://play.google.com/store/apps/details?id=com.release.mathgame&pli=1) | `Kotlin` `Android SDK` `Material Design` | ✅ Published on Google Play Store · 20+ dynamic arithmetic challenges · Real-time score tracking · Optimized for multiple device sizes |
-| 🎵 **Music Streaming App** *(In Progress)* | `React Native` `Node.js` `Spotify Web API` | 🔄 Cross-platform app with live music data · REST API integration · Component-based architecture · Responsive UI |
+| 🎮 [**Math Game**](https://play.google.com/store/apps/details?id=com.release.mathgame) | `Kotlin` `Android SDK` `Material Design` | ✅ Published on Google Play Store · 20+ dynamic arithmetic challenges · Real-time score tracking · Optimized for multiple device sizes |
 
 </div>
 
@@ -206,11 +205,11 @@ object PeerHamdhan {
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/peerhamdhan)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/peerhamdhan)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PeerHamdhan)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:peerhamdhan2005@gmail.com)
-[![Play Store](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store)
+[![Play Store](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=google-play&logoColor=white)](https://play.google.com/store/apps/developer?id=Hamdhan)
 
-![Profile Views](https://komarev.com/ghpvc/?username=peerhamdhan&color=70a5fd&style=flat-square&label=Profile+Views)
+![Profile Views](https://komarev.com/ghpvc/?username=PeerHamdhan&color=70a5fd&style=flat-square&label=Profile+Views)
 
 </div>
 
@@ -221,4 +220,3 @@ object PeerHamdhan {
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" />
-
